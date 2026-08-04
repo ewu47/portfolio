@@ -30,40 +30,43 @@ const skillGroups = [
       { name: 'Python', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg' },
       { name: 'TypeScript', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg' },
       { name: 'JavaScript', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' },
-      { name: 'Node.js', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg' },
-      { name: 'Java', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg' },
+      { name: 'SQL', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg' },
+      { name: 'R', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg' },
       { name: 'C', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg' },
       { name: 'Rust', icon: '/assets/rust.png' },
-      { name: 'R', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg' },
     ],
   },
   {
-    label: 'Frameworks',
+    label: 'Frameworks & Tools',
     skills: [
       { name: 'React', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg' },
       { name: 'Next.js', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg' },
       { name: 'FastAPI', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg' },
-      { name: 'Three.js', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg' },
+      { name: 'Node.js', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg' },
+      { name: 'Tauri', icon: 'https://cdn.simpleicons.org/tauri/24C8DB' },
+      { name: 'Docker', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg' },
+      { name: 'Storybook', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg' },
+      { name: 'Git', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg' },
+      { name: 'AWS', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg' },
+      { name: 'n8n', icon: 'https://cdn.simpleicons.org/n8n/EA4B71' },
     ],
   },
   {
     label: 'Databases',
     skills: [
       { name: 'PostgreSQL', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg' },
-      { name: 'MongoDB', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg' },
-      { name: 'Snowflake', icon: 'https://cdn.simpleicons.org/snowflake/29B5E8' },
       { name: 'Supabase', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg' },
+      { name: 'Snowflake', icon: 'https://cdn.simpleicons.org/snowflake/29B5E8' },
+      { name: 'MongoDB', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg' },
     ],
   },
   {
-    label: 'Tools & Cloud',
+    label: 'AI / ML',
     skills: [
-      { name: 'Docker', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg' },
-      { name: 'Git', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg' },
-      { name: 'AWS', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg' },
-      { name: 'Vercel', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg' },
-      { name: 'n8n', icon: 'https://cdn.simpleicons.org/n8n/EA4B71' },
-      { name: 'Tableau', icon: 'https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v11/icons/tableau.svg' },
+      { name: 'PyTorch', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg' },
+      { name: 'scikit-learn', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg' },
+      { name: 'Pandas', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg' },
+      { name: 'NumPy', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg' },
     ],
   },
 ]
@@ -72,22 +75,17 @@ const courseGroups = [
   {
     label: 'Computer Science',
     courses: [
-      'Introduction to Computer Science I & II',
-      'Systems Programming I & II',
+      'Computer Science I & II',
+      'Data Structures',
+      'Systems Programming',
       'Theory of Algorithms',
-      'Intro to Database Systems',
+      'Databases',
       'Discrete Mathematics',
     ],
   },
   {
     label: 'Statistics & Mathematics',
-    courses: [
-      'Applied Regression Analysis',
-      'Numerical Linear Algebra',
-      'Linear Algebra',
-      'Calculus II & III',
-      'Mathematical Probability',
-    ],
+    courses: ['Applied Regression Analysis', 'Numerical Linear Algebra'],
   },
 ]
 
@@ -169,13 +167,16 @@ export default function HomePage() {
           <h1>Edward Wu</h1>
           <p className="subtitle">CS &amp; Statistics @ UChicago &middot; NCAA D3 Soccer</p>
           <p className="bio">
-          Hello there! I'm Edward (Eddie) Wu, a 2nd year sophomore studying CS (spec. leaning towards ML) and Statistics at UChicago.
-
-         
+            Hello there! I&apos;m Edward (Eddie) Wu, a 3rd-year studying CS (leaning towards ML) and Statistics at
+            UChicago.
           </p>
           <p className="bio">
-          I'm currently interested in the SWE and startup space (still figuring out specifically what I like), and also anything to do with ML + analytics.
-
+            I&apos;m currently interested in the SWE and startup space (still figuring out specifically what I like),
+            and also anything to do with ML + analytics. Recently shipped{' '}
+            <a href="https://make24.live" target="_blank" rel="noopener noreferrer">
+              make24.live
+            </a>
+            — a real-time multiplayer 24 Game.
           </p>
           <nav className="nav-links">
             {links.map((l) => (
@@ -231,7 +232,7 @@ export default function HomePage() {
                 D.E. Shaw (on-campus), Millennium Partners (on-campus).
               </li>
               <li>
-                UChicago Trading Competition —{' '}
+                UChicago Trading Competition — 9th / 48 teams ·{' '}
                 <a href="https://github.com/ewu47/UTC-Chicago6-Case1">Github</a>
               </li>
               <li>
@@ -301,40 +302,21 @@ export default function HomePage() {
           <div className="experience-item">
             <div className="exp-header">
               <h3>SAS</h3>
-              <span className="exp-date">May 2026 - Aug 2026</span>
-            </div>
-            <p className="exp-role">Software Developer &amp; Testing Intern</p>
-            <ul className="exp-bullets">
-              <li>Flow Team — SAS Studio web application on SAS Viya.</li>
-            </ul>
-          </div>
-          <div className="experience-item">
-            <div className="exp-header">
-              <h3>
-                <a href="https://mergeworks.org/" target="_blank" rel="noopener noreferrer">
-                  MergeWorks
-                </a>
-              </h3>
               <span className="exp-date">May 2026 — Present</span>
             </div>
-            <p className="exp-role">AI Agent &amp; Automation Co-Builder · Pod 1</p>
+            <p className="exp-role">Software Engineer Intern — Data Flows Team</p>
             <ul className="exp-bullets">
               <li>
-                Shipped human-in-the-loop inventory decision-support for Colon B Dental Clinic (Thailand) — staff
-                forms, owner dashboard, and n8n automation for a live clinic client.
+                Collaborate with UX and testing in an Agile/Scrum environment to engineer canvas grid and alignment
+                features for SAS Data and AI Studio data flows, used by analysts across 90% of Fortune 100 enterprises.
               </li>
               <li>
-                Built Next.js owner dashboard (8 tabs) and React staff client wired to 5 authenticated n8n webhooks.
+                Implement gridline rendering, snap-to-grid, and real-time alignment guide logic with React, TypeScript,
+                and GoJS — experimenting with Storybook to improve layout precision for large-scale enterprise flows.
               </li>
               <li>
-                Implemented hybrid data reads — Google Sheets via service-account JWT with n8n webhook fallback.
-              </li>
-              <li>
-                Designed reusable hooks for trigger, async job polling, and live dashboard refresh; separated
-                deterministic inventory math from LLM narrative so reorder quantities cannot be hallucinated.
-              </li>
-              <li>
-                Authored production-readiness docs covering GPT timeouts, Sheets outages, and concurrent submissions.
+                Author 40 Jest unit tests and Playwright end-to-end integration/regression suites, securing 90%+ code
+                coverage in automated CI/CD pipelines.
               </li>
             </ul>
           </div>
@@ -343,11 +325,19 @@ export default function HomePage() {
               <h3>North Carolina Football Club</h3>
               <span className="exp-date">Jul — Oct 2025</span>
             </div>
-            <p className="exp-role">Part-Time Data Analyst</p>
+            <p className="exp-role">Data Analyst (Part-Time)</p>
             <ul className="exp-bullets">
-              <li>Analyzed GPS data for 25+ professional athletes</li>
-              <li>Sent weekly visual analysis reports to coaches</li>
-              <li>Also trained with the professional team at times when needed. Super fun.</li>
+              <li>
+                Designed a PostgreSQL database centralizing 40 metrics for 25+ USL Championship athletes across training
+                and matches.
+              </li>
+              <li>
+                Ingested 30,000+ StatSports GPS entries in Python/R, surfacing load and recovery trends for coaching
+                decisions.
+              </li>
+              <li>
+                Cut manual reporting time by 80% via automated weekly Plotly/ggplot2 dashboards and individual analysis.
+              </li>
             </ul>
           </div>
           <div className="experience-item">
@@ -357,7 +347,7 @@ export default function HomePage() {
             </div>
             <p className="exp-role">Computer Assistant</p>
             <ul className="exp-bullets">
-              <li>Providing IT support for the dean of the college and the faculty that support.</li>
+              <li>Providing IT support for the dean of the college and supporting faculty.</li>
             </ul>
           </div>
         </div>
@@ -393,10 +383,10 @@ export default function HomePage() {
             </div>
             <ul className="exp-bullets">
               <li>
-                Athletic Honors: All-American 4th Team, All-Region 1st Team, UAA 1st Team, Academic All-District, UAA All
-                Academic
-                <li>Cool record: Scored the 2 fastest consecutive goals in program history (19s, 2025)</li>
+                Athletic Honors: All-American 4th Team, All-Region 1st Team, UAA 1st Team, CSC Academic All-District,
+                Academic All-UAA, UAA Presidents Council Scholar-Athlete (2025–26)
               </li>
+              <li>Cool record: Scored the 2 fastest consecutive goals in program history (19s, 2025)</li>
               <li>Part of the leadership council, Team Impact Leadership Team, and Order of the C representative</li>
               <li>Grew up playing for NCFC Academy for 7 years</li>
               <li>NCFC USL Two player for 2 years</li>
@@ -410,14 +400,14 @@ export default function HomePage() {
                 </a>
               </h3>
             </div>
-            <p className="exp-role">Webmaster</p>
+            <p className="exp-role">Web Developer</p>
             <ul className="exp-bullets">
               <li>
                 Solely developed{' '}
                 <a href="https://www.uchicagosportsanalytics.com" target="_blank" rel="noopener noreferrer">
                   the club website
                 </a>{' '}
-                using TypeScript, React
+                with TypeScript/React on Vercel — 400+ page visits.
               </li>
             </ul>
           </div>

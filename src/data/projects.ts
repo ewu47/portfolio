@@ -27,21 +27,23 @@ export const projects: Project[] = [
   {
     slug: 'swarm-wallet',
     title: 'Swarm Wallet',
-    description: 'AI purchase intelligence — parallel browser agents scrape retailers and synthesize ranked recommendations.',
-    tags: ['Node.js', 'WebSocket', 'Browserbase', 'Stagehand', 'Next.js', 'Snowflake'],
+    description:
+      'AI shopping platform launching parallel browser agents across 6 live retailers — Top 3 Inference Track at Uncommon Hacks.',
+    tags: ['TypeScript', 'React', 'Node.js', 'Stagehand', 'Snowflake', 'WebSocket'],
     tier: 'hackathon',
     award: 'Uncommon Hacks · Top 3 Inference',
     link: 'https://github.com/feixiangpeng/Swarm_Wallet',
     deepDive: {
       overview:
-        'Swarm Wallet deploys a coordinated swarm of browser agents that scrape relevant retailers in parallel, then an LLM coordinator synthesizes findings into a ranked purchase recommendation with live replay.',
+        'AI shopping platform that launches parallel browser agents across 6 live retailers, reducing price-ranked search time by 60%. An LLM coordinator synthesizes findings into ranked recommendations with live agent status streamed over WebSocket.',
       highlights: [
-        'Owned backend orchestration — planner, spawner, per-site agents, coordinator, and WebSocket server',
+        'Orchestrated multi-agent pipeline with Stagehand for structured data extraction; streamed agent status via WebSocket',
+        'Integrated Snowflake for persistent search memory: price history and semantic routing from past queries',
+        'Integrated Wafer inference API to serve open-source LLMs across agents, cutting inference cost vs. proprietary APIs',
         'Semaphore-gated LLM concurrency prevents rate-limit cascades across parallel agent runs',
-        'Typed event contract (`agent_update` / `verdict`) decouples Node.js backend from Next.js frontend',
-        'Snowflake warehouse stores 90-day price history, outlier detection, and semantic memory dashboard',
       ],
-      impact: 'Top 3 in the Inference Track at Uncommon Hacks — validated parallel agent orchestration under real-time UI constraints.',
+      impact:
+        'Top 3 in the Inference Track at Uncommon Hacks — validated parallel agent orchestration under real-time UI constraints.',
       links: [
         { label: 'GitHub', href: 'https://github.com/feixiangpeng/Swarm_Wallet' },
         { label: 'YouTube Demo', href: 'https://youtu.be/tHYUi-IQEZ0' },
@@ -51,21 +53,23 @@ export const projects: Project[] = [
   {
     slug: 'silo',
     title: 'Silo',
-    description: 'Agricultural commodity intelligence — quantitative fair-price engine with a Next.js dashboard.',
-    tags: ['FastAPI', 'Next.js', 'Python', 'Gemini', 'API Integrations'],
+    description:
+      'Commodity sale-optimization engine for grain farmers — fair-price model, Market Pressure Index, and Next.js dashboard.',
+    tags: ['Next.js', 'TypeScript', 'FastAPI', 'Python', 'Gemini'],
     tier: 'hackathon',
-    award: 'ALI Hackathon · 3rd Place',
+    award: 'ALI Builds Hackathon · 3rd Place',
     link: 'https://github.com/ewu47/Silo',
     deepDive: {
       overview:
-        'Silo combines a FastAPI quantitative engine with a Next.js frontend to surface commodity pricing insights — fair price, transport, storage, and MPI metrics from 6+ API integrations.',
+        'Built a commodity sale-optimization engine computing expected value across sell-now, wait, and store+hedge scenarios from live CBOT futures, USDA, FRED, and NOAA data — with a Next.js dashboard for recommendations and fair-price breakdowns.',
       highlights: [
-        'FastAPI engine: fair price, transport, storage carry, scenario EV, and Market Pressure Index — all deterministic',
-        'Integrated 6+ APIs (yfinance, USDA, FRED, NOAA, geocoding, ag news) with caching and graceful fallbacks',
-        'Gemini used only for interpretation; quantitative decisions stay in the Python layer',
-        'Next.js frontend with Zod-validated forms, Recharts dashboard, and KaTeX methodology tab',
+        'Custom fair-price model (futures + regional basis + seasonality + weather) and a composite Market Pressure Index',
+        'Python/FastAPI backend exposing REST endpoints for the optimization engine',
+        'Gemini 2.5 translates model outputs into plain-language interpretations and surfaces nearby co-op buyers',
+        'Next.js/TypeScript dashboard for sell/wait/store recommendations and fair-price breakdowns',
       ],
-      impact: '3rd place at the ALI Hackathon — separated quantitative modeling from LLM interpretation for trustworthy outputs.',
+      impact:
+        '3rd place at the ALI Builds Hackathon — separated quantitative modeling from LLM interpretation for trustworthy farmer-facing outputs.',
       links: [
         { label: 'GitHub', href: 'https://github.com/ewu47/Silo' },
         { label: 'YouTube Demo', href: 'https://youtu.be/U67-uGRipGI' },
@@ -100,6 +104,48 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: 'maketwentyfour',
+    title: 'Make 24: 1v1',
+    description:
+      'The first real-time multiplayer 24 Game — blitz, timed, and 1v1 modes with ELO matchmaking. Live at make24.live.',
+    tags: ['React', 'TypeScript', 'Vite', 'Supabase', 'Tailwind CSS'],
+    tier: 'shipped',
+    link: 'https://make24.live',
+    deepDive: {
+      overview:
+        'Built the first real-time multiplayer 24 Game. Players race to form 24 using arithmetic from shared card sets, with blitz, timed, and 1v1 modes plus ELO ratings and friend challenges.',
+      highlights: [
+        'Custom TypeScript engine: recursive solver, puzzle generation, undo logic, and multiple game modes',
+        'Real-time multiplayer state-sync over Supabase Realtime with concurrent move resolution',
+        'ELO-based matchmaking and reconnection recovery to keep game state consistent across dropped/rejoining clients',
+      ],
+      impact:
+        'Launched publicly at make24.live — 50+ users across blitz, timed, and 1v1 modes.',
+      links: [{ label: 'Live Site', href: 'https://make24.live' }],
+    },
+  },
+  {
+    slug: 'uchicago-trading-competition',
+    title: 'UChicago Trading Competition',
+    description:
+      'Algorithmic market-making bot trading equities, an ETF, European options, and Fed-rate prediction markets — 9th / 48 teams.',
+    tags: ['Python'],
+    tier: 'shipped',
+    award: '9th / 48 teams',
+    link: 'https://github.com/ewu47/UTC-Chicago6-Case1',
+    deepDive: {
+      overview:
+        'Built and used an algorithmic market-making bot trading equities, an ETF, European options, and Fed-rate prediction markets against a custom live market exchange, using fair-value models recalibrated from simulated live earnings and CPI prints.',
+      highlights: [
+        'Fair-value models recalibrated from simulated live earnings and CPI prints',
+        'Low-latency signal-detection loop (1.5s cadence) across the options book for put-call parity and box-spread mispricings',
+        'Used implied pricing to detect and trade ETF NAV dislocations against the underlying basket',
+      ],
+      impact: 'Placed 9th out of 48 teams at the UChicago Trading Competition.',
+      links: [{ label: 'GitHub', href: 'https://github.com/ewu47/UTC-Chicago6-Case1' }],
+    },
+  },
+  {
     slug: 'divvy-analysis',
     title: 'Divvy Data Analysis',
     description: 'Where did all the Divvy Bikes go? Visualization of 5M+ Chicago bike trip records surrounding UChicago',
@@ -121,60 +167,40 @@ export const projects: Project[] = [
   {
     slug: 'uchicago-sports-analytics',
     title: 'UChicago Sports Analytics Site',
-    description: 'Official organization website, solely developed and deployed on Vercel.',
+    description: 'Official organization website with 400+ page visits — solely developed and deployed on Vercel.',
     tags: ['TypeScript', 'React', 'Vercel'],
     tier: 'shipped',
     link: 'https://www.uchicagosportsanalytics.com',
     deepDive: {
       overview:
-        'Designed and shipped the official web presence for the organizationm, this was quite fun to create since I had freedom on anything basically.',
+        'Designed and shipped the official web presence for the organization. Fun to build with full creative freedom.',
       highlights: [
         'Owned design-to-production execution as the sole developer',
         'Set up maintainable TypeScript React structure for future contributors',
         'Deployed and monitored on Vercel for reliable updates',
       ],
       impact:
-        'Provided a polished central hub for recruiting, events, and club visibility with an easy-to-maintain codebase.',
+        'Provided a polished central hub for recruiting, events, and club visibility — 400+ page visits.',
       links: [{ label: 'Live Site', href: 'https://www.uchicagosportsanalytics.com' }],
-    },
-  },
-  {
-    slug: 'maketwentyfour',
-    title: 'MakeTwentyFour',
-    description: 'Multiplayer game of "Make 24"',
-    tags: ['React', 'TypeScript', 'Supabase'],
-    tier: 'building',
-    status: 'Coming Soon',
-    deepDive: {
-      overview:
-        'A realtime multiplayer math game where players race to form 24 using arithmetic from shared card sets.',
-      highlights: [
-        'This was a game thats pretty popular and I also played with my family growing up.',
-        'Realtime match state synchronization',
-        'Lightweight game loop focused on speed, fairness, and replayability',
-        'Clear UX for quick onboarding and competitive rounds',
-      ],
-      impact:
-        'Targets a fun, social way to practice arithmetic, hope to make it have a rating system with more features in the future.',
-      links: [],
     },
   },
   {
     slug: 'pulse',
     title: 'Pulse',
-    description: 'Interactive App and website blocker with social study sessions to focus on work.',
-    tags: ['React', 'TypeScript'],
+    description:
+      'Cross-platform focus menu bar app with system-level app/website blocking — Tauri (Rust + React).',
+    tags: ['Rust', 'React', 'TypeScript', 'Tauri', 'Docker'],
     tier: 'building',
-    status: 'Coming Soon',
+    status: 'In Progress',
     deepDive: {
-      overview: 'Currently just local blocker, need to add social features in the future.',
+      overview:
+        'Cross-platform menu bar app built with Tauri (Rust + React/TypeScript) for focus session management, with system-level blocking and native notification suppression.',
       highlights: [
-        'Focus-mode controls for app and site blocking',
-        'Shared sessions for peer accountability and momentum',
-        'Planned progress tracking to reinforce healthy habits',
-        'Might implement an AI Agent/assistant to help focus on work, or even a CV to see common trends among productivity.',
+        'Rust state machine for focus cycle automation, timer persistence, and window state synchronization',
+        'System-level app/website blocking and macOS notification suppression via native OS APIs',
+        'GitHub Actions CI with Docker Buildx and layer caching to cross-compile Tauri/Rust to Linux',
       ],
-      impact: 'I sometimes cannot focus on work, this is the solution to that. I also think its cool to see your study stats.',
+      impact: 'Built to fix my own focus problem — and make study stats something you actually want to look at.',
       links: [],
     },
   },
